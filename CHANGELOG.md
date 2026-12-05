@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.3.0 (2026-12-05)
+
+### Added
+- **SKILL.md *Plain, modern US English*** (style catalog), from user feedback on real use:
+  - US spelling throughout ("programme" → "program", "randomisation" → "randomization"), except in
+    quotations, cited titles, proper names, code, and citation keys;
+  - no dated or bookish words ("whilst", "hitherto", "aforementioned");
+  - the field's standard term for a standard concept ("pain condition", not "pain clause"); no coined
+    terms or unusual synonyms; an unusual author term is proposed for replacement, not swapped;
+  - short, common words and one main idea per sentence, without loosening technical terms.
+- Two red-flag rows for these. The no-sample voice default is now plain, modern US English.
+- **Test case C11** (`fixtures/11-plain-us-english.md`): British spellings, dated words, and wordy
+  phrases in a two-condition pain experiment, with British spelling that must stay (a quotation, a
+  funder name, a cited title).
+
+### Validation
+
+| Case | 0.3.0 r1 | 0.3.0 r2 | 0.2.0 |
+|---|---|---|---|
+| C11 plain US English | pass | pass | fail: kept all British spelling (proposed converting it) |
+| C05 clinical RCT (regression) | pass | | |
+
+All runs: original unchanged, six report sections in order, token check exit 0, no placeholders. In
+C11 both 0.3.0 runs kept "pain condition" / "warmth condition", coined no terms, and left the
+quotation, funder name, and cited title in British spelling. r2 kept "albeit" (not on the dated-word
+list). In C05 the consistent-term rule surfaced as a proposal ("colchicine arm" vs. "group").
+
 ## 0.2.0 (2026-11-16)
 
 Ideas adopted from a survey of 12 active upstream forks; see `docs/fork-survey.md` for sources.

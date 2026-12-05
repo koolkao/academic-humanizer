@@ -27,7 +27,7 @@ PRIMARY = {"C01": "01-pediatric-sleep.md", "C09": "01-pediatric-sleep.md", "C02"
            "C03": "03-nih-aims.md", "C04": "04-qualitative-sociology.md",
            "C05": "05-clinical-rct-abstract.md", "C06": "06-rebuttal-letter.md",
            "C10": "06-rebuttal-letter.md", "C07": "07-voice-match.draft.md",
-           "C08": "08-humanities-chicago.md"}
+           "C08": "08-humanities-chicago.md", "C11": "11-plain-us-english.md"}
 SECTIONS = ["files", "unresolved", "claim-strength", "substantive", "prose", "preservation"]
 MARK = re.compile(r"\[AUTHOR|\[passage omitted|\[omitted|\[redacted", re.I)
 

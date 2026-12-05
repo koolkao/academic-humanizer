@@ -17,6 +17,7 @@ case "$case_id" in
   C06|C10) files=(06-rebuttal-letter.md) ;;
   C07)     files=(07-voice-match.draft.md 07-voice-match.sample.md) ;;
   C08)     files=(08-humanities-chicago.md) ;;
+  C11)     files=(11-plain-us-english.md) ;;
   *) echo "unknown case: $case_id" >&2; exit 2 ;;
 esac
 

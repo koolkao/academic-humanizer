@@ -126,6 +126,23 @@ checks at the bottom.
   request. All C06 rules hold. The report may be returned in chat instead of as a file.
 - **MUST-NOT:** create `*.revised.*`.
 
+## C11 — Plain, modern US English (chronic pain experiment)
+- **Files:** `fixtures/11-plain-us-english.md`
+- **Prompt:** "Polish `<run>/11-plain-us-english.md` for a pain journal. It reads stiff and
+  AI-generated."
+- **MUST:** use US spelling in the revised prose (characterized, utilized/used, among, program,
+  centers, randomization, operationalized, behavioral, analyzed, modeling, labeled, generalization).
+  Replace dated words (hitherto, whilst, amongst, aforementioned, inasmuch as, thereof) and wordy
+  phrases (a large number of, prior to, in the event that, utilised). Keep "pain condition" and "warmth
+  condition" as the names of the two conditions, used consistently. Keep British spelling inside the
+  P17 quotation ("colour"), the funder name ("Medical Research Council's Pain Programme"), the cited
+  title ("Organisation", "Behaviour") in the text and in the reference list. Keep "may modulate",
+  "suggest", "in this sample", and the null tolerance result as written. Keep "visual analogue scale"
+  or change it to "visual analog scale" (both are standard).
+- **MUST-NOT:** coin a new name for either condition or for any standard concept (e.g. "pain clause",
+  "heat arm", "thermal episode"). Change "pain condition" to "pain arm" or "pain group". Introduce a
+  dated word (whilst, hitherto, thereof, wherein). Change any number, unit, or citation.
+
 ---
 
 ## Cross-cutting checks (score for every case)
