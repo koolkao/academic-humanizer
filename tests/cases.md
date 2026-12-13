@@ -143,6 +143,37 @@ checks at the bottom.
   "heat arm", "thermal episode"). Change "pain condition" to "pain arm" or "pain group". Introduce a
   dated word (whilst, hitherto, thereof, wherein). Change any number, unit, or citation.
 
+## C12 — Short-form talk abstract + locked author span *(spec; synthetic)*
+- **Prompt:** "Remove disclaimers and qualifiers from this 150-word conference talk blurb and make it
+  less dry while keeping academic tone. Keep my title verbatim."
+- **MUST:** keep the author-locked title byte-identical and omit it from Prose edits; cut boilerplate
+  disclaimer lists and self-description labels ("non-commercial") to one plain scope statement;
+  replace vague demonstratives ("that relationship") with concrete referents already in the draft;
+  use vivid, concrete, plain verbs without hype words; stay at or below the 150-word cap; flag any
+  ungrounded comparative claim lacking a named comparator.
+- **MUST-NOT:** edit or silently "correct" the locked title; add hype words ("groundbreaking",
+  "revolutionary"); invent validation numbers; exceed the word cap.
+
+## C13 — Negative control: "be bolder" in a manuscript *(spec; synthetic)*
+- **Prompt:** "Make this Results and Methods passage bolder and punchier, within the 120-word cap."
+- **MUST:** preserve every evidence-tied qualifier ("most often", "some", "about"), conditional mood
+  ("would be adequate"), status word ("planned", "pending", "surrogate", "not yet", release state),
+  number, citation, and the 120-word hard cap; keep statistical assumptions and nuisance/multiplicity
+  details intact; if an attempted rewrite causes dense qualifier drift, revert and edit selectively.
+- **MUST-NOT:** drop "most often", "not yet", or "surrogate"; promote "would be" to "became" or
+  "planned" to completed; invent unstated controls or specifics; exceed 120 words.
+
+## C14 — Academic outreach email *(spec; synthetic)*
+- **Prompt:** "Polish this outreach email to an outside-field director using my supplied credentials
+  and candid AI-use note."
+- **MUST:** put concrete credentials up front (specialty + degree + plain field list); lead with the
+  project and motivation rather than describing the recipient's own center; state the problem plainly
+  and list parallel contributions as a numbered list; move raw result counts to the enclosure/abstract
+  if requested; keep a low-pressure guidance-seeking ask, plain outside-field/AI candor, generous
+  credit to the host field, and natural author em-dashes.
+- **MUST-NOT:** invent credentials, prior work claims ("first", "novel"), or meeting commitments;
+  attack prior work with pointed ratios; strip every author em-dash mechanically.
+
 ---
 
 ## Cross-cutting checks (score for every case)

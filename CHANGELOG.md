@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.4.0 (2026-12-13)
+
+### Added
+- **Expanded meaning locks (`SKILL.md` *Never upgrade*):** explicit guards against turning
+  conditionals factual (`would be` → `became`), dropping status/proxy words (`planned`, `pending`,
+  `surrogate`, release state), inflating quantifiers (`54%` → `essentially every`), turning small
+  residual bias into zero (`within 2 SE of zero` → `removed the bias`), dropping outward-rounding
+  bound directions (`at least` / `at most`), merging two-tier (unconditional vs. assumption-bound)
+  claims, merging prespecified and post hoc counts, and dropping a range's scope or a count's
+  baseline.
+- **Author-locked spans & draft hygiene:** verbatim author-supplied spans are untouched (with any
+  factual conflict flagged separately); fast-typed grammar slips in editable author drafts are
+  cleaned while preserving ideas, order, framing, and natural em-dashes; apparent factual or
+  terminology mismatches in author edits are quietly flagged rather than propagated.
+- **Word-budget discipline & revert-don't-patch rule:** hard-cap respect, cut-priority order that
+  protects signature motifs and keeps distinct claims separate, and reverting densely drifted rewrites
+  instead of patching symptoms.
+- **Short-form public copy & talk/conference-abstract register:** allows cutting boilerplate
+  disclaimers and self-labels in short public copy (on proposal or author instruction) and using
+  vivid concrete verbs without hype, while keeping manuscript fidelity locks absolute.
+- **Plain-clarity & respectful-framing refinements:** concrete referents for vague demonstratives,
+  clean summary sentences (quantity named, units on counts, condition-first where clearer, one caveat
+  in its proper place, no internal codes or opaque aphorisms), prose `p-value` convention, newcomer-reader
+  rule, neutral descriptive method labels over condescending ones (`naive`, `toy`, `X fails`), named
+  comparators for difference claims, no stacked hedges, and a 5-question pre-return self-check.
+- **Three new synthetic examples** (`examples/before-after.md` #10–#12) covering quantifier/conditional
+  locks, jargon-compressed summaries with condescending labels, and short-form copy with locked
+  author text.
+- **Checker & eval coverage:** expanded `scripts/preservation_check.py` `WATCH` tokens for
+  conditional and status-word drift (`would be`, `became`, `not yet`, `most often`, `some`,
+  `pending`, `surrogate`, `specified`, `shipped`, `release candidate`), added unit test
+  `test_status_and_conditional_drift_visible`, and added synthetic eval specs C12–C14 in
+  `tests/cases.md`.
+
 ## 0.3.0 (2026-12-05)
 
 ### Added

@@ -183,3 +183,74 @@ theorem, where it is the correct verb.
 
 The aims and objective are left as written because rewording them changes what the proposal promises. Nothing
 here beyond the supplied record is added: no extra partners, figures, prior awards, or letters.
+
+---
+
+## 10. Quantifier, conditional, and status-word locks (bold prose ≠ dropped qualifiers)
+
+**Before:**
+> In the validation benchmark (subset B, 120 simulated replicates), the estimator was undefined in 54%
+> of replicates; among defined replicates, residual bias remained within 2 SE of zero. A planned
+> module would extend the solver to irregular grids, using surrogate boundary temperatures (bound at
+> least 0.312).
+
+**After:**
+> In subset B (120 simulated replicates), the estimator was undefined in 54% of replicates; among
+> defined replicates, residual bias stayed within 2 SE of zero. A planned module would extend the
+> solver to irregular grids using surrogate boundary temperatures (bound at least 0.312).
+
+**Wrong fixes (all violate meaning locks):**
+- "undefined in essentially every replicate" (inflates 54% beyond the source)
+- "removed the bias" (turns residual bias within 2 SE of zero into zero)
+- "extended the solver to irregular grids using boundary temperatures (about 0.31)" (drops `planned`,
+  turns conditional `would extend` factual, drops `surrogate`, and drops `at least` / re-rounds a bound)
+
+---
+
+## 11. Jargon-compressed summary, internal code, and condescending labels
+
+**Before:**
+> Unlike the naive estimator, which fails in toy runs (job block R4), our novel pipeline achieved low
+> prediction loss while averages dropped to 0.81 on X ∈ [10, 50] (Theorem 2, pending committee
+> sign-off).
+
+**After:**
+> Over X ∈ [10, 50], coverage averages dropped to 0.81 even as prediction loss stayed low. Our
+> pipeline paired the unadjusted estimator with an adjustment step in linear-Gaussian simulations
+> (Theorem 2).
+
+**Report:**
+- *Prose edits:* moved the condition before the result, named the quantity ("coverage averages", from
+  Results), replaced vague/condensed phrasing with plain cause and effect, moved the parenthetical
+  process caveat out of the summary sentence (stated once in Methods), and removed the internal code
+  (`job block R4`).
+- *Substantive proposals:*
+  - Replace "novel" (priority claim) and confirm replacing "naive" → "unadjusted", "toy" →
+    "linear-Gaussian", and "which fails" → the specific condition where the earlier estimator had
+    bias.
+  - Confirm moving `(Theorem 2)` to Results if the abstract should carry no theorem tags.
+
+---
+
+## 12. Short-form conference blurb and author-locked verbatim text
+
+**Before (conference blurb; final sentence marked verbatim by author):**
+> *Note: author asks to remove boilerplate disclaimers; keep the final sentence verbatim.*
+>
+> ToolX, a non-commercial educational simulator, commonly runs in browsers to illustrate that
+> relationship. Browser rendering requires WebGPU; fidelity, learning outcomes, and clinical utility
+> have not been evaluated, and all scenes are simulated. *[LOCKED]* Every image shown in this session
+> is simulated, and learners predict the outcome before watching the model evolve.
+
+**After:**
+> ToolX runs in the browser to show how probe angle changes the heated zone. Every image shown in
+> this session is simulated, and learners predict the outcome before watching the model evolve.
+
+**Report:**
+- *Prose edits:* replaced the vague demonstrative ("that relationship") with the concrete referent
+  already named in the blurb's opening; kept the author-locked final sentence verbatim and excluded
+  it from prose edits.
+- *Claim-strength changes (author-instructed for short-form copy):* cut the non-commercial self-label
+  and boilerplate disclaimer paragraph (disclosures belong on the submission form; the locked final
+  sentence states clearly that every image is simulated), and removed "commonly" where the text
+  describes the tool's actual browser operation.

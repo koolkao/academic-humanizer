@@ -98,19 +98,20 @@ DIRECTION = {
 WATCH = {
     "hedge": ["may", "might", "could", "suggest", "suggests", "suggesting", "possible", "possibly",
               "likely", "appear", "appears", "consistent with", "preliminary", "potential",
-              "perhaps", "approximately", "about"],
+              "perhaps", "approximately", "about", "most often", "some"],
     "negation": ["not", "no", "none", "neither", "nor", "without", "did not", "does not", "cannot",
-                 "need not"],
-    "modality": ["must", "should", "will", "would", "can", "need", "required", "only where",
-                 "only if", "unless", "if"],
+                 "need not", "not yet"],
+    "modality": ["must", "should", "will", "would", "would be", "can", "need", "required",
+                 "only where", "only if", "unless", "if"],
     "causal/strong": ["cause", "causes", "caused", "causal", "prove", "proves", "demonstrate",
                       "demonstrates", "establish", "establishes", "confirm", "confirms", "leads to",
-                      "results in", "due to", "because", "therefore", "thus"],
+                      "results in", "due to", "because", "therefore", "thus", "became"],
     "association": ["associated", "association", "correlated", "correlation", "linked", "related"],
     "scope": ["all", "always", "never", "every", "universal", "universally", "generalize", "only",
               "first", "any", "in general"],
     "tense (planned vs done)": ["will", "we will", "have added", "we added", "we have", "planned",
-                                "future"],
+                                "pending", "surrogate", "specified", "future", "shipped",
+                                "release candidate"],
 }
 DECLARATION_HEAD = re.compile(
     r"(?im)^(?:#{1,6}\s*|\\(?:section|subsection|paragraph)\*?\{)\s*"

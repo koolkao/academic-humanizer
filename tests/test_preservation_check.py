@@ -128,6 +128,16 @@ class CheckTierTests(unittest.TestCase):
         report, _ = check("three datasets", "two datasets")
         self.assertIn("`three` 1->0", report)
 
+    def test_status_and_conditional_drift_visible(self):
+        report, code = check(
+            "A surrogate endpoint is pending; most often, this mesh would be adequate and is not yet shipped.",
+            "The endpoint is complete; this mesh became adequate and is shipped.",
+        )
+        self.assertEqual(code, 0, report)
+        for token in ("`surrogate` 1->0", "`pending` 1->0", "`most often` 1->0",
+                      "`not yet` 1->0", "`would be` 1->0", "`became` 0->1"):
+            self.assertIn(token, report)
+
 
 if __name__ == "__main__":
     unittest.main()
