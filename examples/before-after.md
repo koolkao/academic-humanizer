@@ -254,3 +254,50 @@ here beyond the supplied record is added: no extra partners, figures, prior awar
   and boilerplate disclaimer paragraph (disclosures belong on the submission form; the locked final
   sentence states clearly that every image is simulated), and removed "commonly" where the text
   describes the tool's actual browser operation.
+
+---
+
+## 13. Results subheaders, misleading harm direction, and the skim path
+
+**Before (Results excerpt; standard `edit` mode):**
+> ### Permissive Cutoffs and Screening Outcomes
+> Notably, in our simulated cohort of 12,000 average-risk adults aged 50 to 74 years, lowering the
+> biomarker cutoff from 4.0 to 2.5 ng/mL increased unnecessary biopsies from 4.1% to 12.6% (risk ratio
+> 3.07, 95% CI 2.74 to 3.44) while cancer detection remained unchanged (1.2% vs 1.2%, p = 0.91).
+>
+> ### Adherence Patterns Can Raise the Rate
+> Skipping the second prescribed inhaler refill within 90 days was associated with a higher 12-month
+> asthma relapse rate (38.1% vs 18.6%; adjusted risk ratio 2.05, 95% CI 1.54 to 2.73; n = 840 adults
+> across 4 clinics).
+
+**After:**
+> ### Permissive Cutoffs and Screening Outcomes
+> In a simulated cohort of 12,000 average-risk adults aged 50 to 74 years, lowering the biomarker
+> cutoff from 4.0 to 2.5 ng/mL increased unnecessary biopsies from 4.1% to 12.6% (risk ratio 3.07, 95%
+> CI 2.74 to 3.44) without changing cancer detection (1.2% vs 1.2%, p = 0.91).
+>
+> ### Adherence Patterns Can Raise the Rate
+> Among 840 adults across 4 clinics, skipping the second prescribed inhaler refill within 90 days was
+> associated with a higher 12-month asthma relapse rate (38.1% vs 18.6%; adjusted risk ratio 2.05, 95%
+> CI 1.54 to 2.73).
+
+**Report:**
+- *Prose edits:* cut boilerplate "Notably," and placed the cohort scope ("Among 840 adults across 4
+  clinics") at the opening of the second subsection's first sentence so heading + sentence 1 carry the
+  anchor number and setting together. All numbers, CIs, p-values, and the observational "associated
+  with" wording stay intact.
+- *Substantive proposals (skim-path check on Results subheaders — not applied silently):*
+  - `"Permissive Cutoffs and Screening Outcomes"` is topic-style and uses a directionally misleading
+    adjective ("permissive" sounds mild, whereas the text reports a threefold rise in unnecessary
+    biopsies). Suggested scope-faithful finding subheader: `"Lower Biomarker Cutoffs Tripled
+    Unnecessary Biopsies Without Increasing Cancer Detection in Simulated Average-Risk Adults"`.
+  - `"Adherence Patterns Can Raise the Rate"` is vague (which rate? in whom? so what?). Suggested
+    scope-faithful finding subheader: `"Skipping the Second Refill Was Associated With Doubled
+    12-Month Asthma Relapse Risk in Adults"`.
+  - Confirm that the Discussion opening and closing paragraphs restate these same bounded findings
+    and match the Abstract's Conclusions.
+
+**Wrong fixes:**
+- Shortening a finding subheader to `"Biomarker Cutoffs"` or `"Adherence"` (flattens the skim path).
+- Rewriting the second subheader as `"Skipping the Second Refill Causes Asthma Relapse"` (upgrades an
+  observational association to causation and drops the 12-month adult scope).

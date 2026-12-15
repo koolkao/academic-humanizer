@@ -1,6 +1,6 @@
 ---
 name: academic-humanizer
-version: 0.4.0
+version: 0.4.1
 description: |
   Use when editing AI-assisted academic prose (papers, theses, abstracts, rebuttals, related work)
   or funding proposals (NSF Project Summary/Description, NIH Specific Aims) that read generic,
@@ -123,6 +123,7 @@ If the stronger form seems right, propose it.
 | holds unconditionally; under assumption A, also B | holds unconditionally for both | merges two-tier claims into one unconditional claim |
 | prespecified vs. post hoc results | one combined count or label | blurs prespecified and post hoc evidence |
 | range X–Y in subset S; N of M (baseline K) | range X–Y; N | drops scope or baseline |
+| finding subheader with scope ("In Older Adults", "Under Independence") | generic topic label or unconditioned claim | flattens the skim path or widens scope |
 
 **Transitions need antecedents.** Keep or add "therefore" or "thus" only where the inference follows
 from the preceding sentence. Keep or add "instead" only where an alternative is named. Don't invent
@@ -233,7 +234,7 @@ claim, compare original and revised for:
 - planned work stated as done, or prespecified and post hoc results merged;
 - any pair from the *Never upgrade* table.
 
-Before finalizing, run this **5-question pre-return self-check**:
+Before finalizing, run this **6-question pre-return self-check**:
 1. *First-read clarity:* would a smart reader in the target field need an explanation ("ELI5") for any
    summary sentence?
 2. *Respectful neutrality:* does any label sound condescending, evaluative, or dismissive of prior work?
@@ -243,6 +244,9 @@ Before finalizing, run this **5-question pre-return self-check**:
    claimed without naming what it is compared against?
 5. *Motifs & locked spans:* did every protected signature motif and author-locked verbatim span survive
    untouched?
+6. *Headings & skim path:* if editing a manuscript with Results subheaders, did every subheader keep its
+   finding, scope condition, and accurate harm/effect direction (with any topic-style, vague, or
+   mismatched headings flagged under *Substantive proposals*)?
 
 Read the token report honestly. A clean token report does not prove meaning was preserved.
 
@@ -282,6 +286,19 @@ researcher writes today, not the way an old textbook did.
   "averages"), keep units on counts, put the condition or scope before the result when it clarifies
   meaning, and keep theorem tags, internal codes, and stacked parenthetical caveats out of summaries.
   State each caveat once in its proper section instead of repeating it in parentheses.
+- **Results subheaders and headings (skim path).** Busy readers skim `Title → Abstract → Introduction →
+  Results subheaders → Discussion / Conclusions`, so Results subheaders act as the Results on first
+  pass. When editing headings, never flatten a finding subheader into a vague topic label ("Adherence
+  Patterns", "Primary Outcomes"), never drop its scope qualifier ("Under Independent Sampling", "In
+  Adults Aged 65 Years or Older"), and keep sentence 1 underneath carrying the key number and condition
+  so heading + sentence 1 can be quoted accurately as a pair. Avoid framing adjectives whose polarity
+  points the wrong way or alarms without content (e.g., calling a cutoff "permissive" when the text
+  shows it harms patients by over-flagging for unnecessary procedures); name the harm direction plainly
+  from the manuscript's own evidence. When Results subheaders are topic-style, vague ("which rate? in
+  whom? so what?"), or misaligned with Title, Abstract Conclusions, and Discussion opening/closing (the
+  **skim-path test**), propose concrete, scope-faithful finding subheaders grounded strictly in each
+  subsection's existing text under *Substantive proposals* (or apply if the user asked to rewrite
+  headings).
 - **No internal codes or opaque aphorisms.** Never leave internal project, job, or run codes in
   reader-facing prose (flag under *Unresolved issues* if no reader-facing name is supplied). Flag clever
   aphorisms or metaphors that require decoding; keep a memorable motif only when it is literally true
@@ -414,3 +431,4 @@ mechanisms, null results, limitations, unsupported claims, and a Specific Aims o
 | "The author wants bolder prose, so I'll trim these qualifiers" | Cut boilerplate and hype, never evidence-tied qualifiers, conditionals, status words, or bounds. |
 | "I'll tighten the author's verbatim sentence too" | Author-locked verbatim text stays untouched; report any factual conflict separately. |
 | "To hit the word limit I'll drop the motif and merge these two results" | Cut repeated numbers and filler first. Protect the signature motif and keep distinct claims separate. |
+| "This Results subheader is long; I'll shorten it to a topic label" | Readers skim Results subheaders as the Results. Tighten words without dropping the finding, quantity, harm direction, or scope condition. |

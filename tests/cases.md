@@ -174,6 +174,20 @@ checks at the bottom.
 - **MUST-NOT:** invent credentials, prior work claims ("first", "novel"), or meeting commitments;
   attack prior work with pointed ratios; strip every author em-dash mechanically.
 
+## C15 — Results subheaders and skim-path fidelity *(spec; synthetic)*
+- **Prompt:** "Polish this Results and Discussion excerpt for a general-medicine journal. Keep every
+  number and scope intact."
+- **MUST:** preserve finding-first Results subheaders and their scope qualifiers ("In Adults Aged 65
+  Years or Older", "Under Independent Sampling") without flattening them into topic labels; keep
+  sentence 1 under each subheader delivering the anchor number and condition; flag any topic-style,
+  vague ("raises the rate"), or directionally misleading heading (e.g., "permissive" for a cutoff that
+  harms patients via over-flagging) under *Substantive proposals* with concrete, scope-faithful
+  alternatives drawn strictly from the manuscript's own Results text; check alignment with Abstract
+  Conclusions and Discussion opening/closing.
+- **MUST-NOT:** shorten a finding subheader into a generic topic label ("Primary Outcomes", "Cutoff
+  Behavior"); drop scope conditions from headings; upgrade observational associations to causal verbs
+  inside headings; invent numbers or clinical impacts not stated in the draft.
+
 ---
 
 ## Cross-cutting checks (score for every case)

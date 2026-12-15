@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.4.1 (2026-12-15)
+
+### Added
+- **Results subheaders & skim-path fidelity (`SKILL.md`):**
+  - Meaning-lock row protecting finding-first Results subheaders and their scope qualifiers from being
+    flattened into generic topic labels or overgeneralized during prose tightening.
+  - Style-catalog guidance for headings on the reader skim path (`Title → Abstract → Introduction →
+    Results subheaders → Discussion / Conclusions`): keep findings, specific quantities, scope
+    conditions, and quotable heading + first-sentence pairs intact; avoid framing adjectives whose
+    polarity contradicts the actual harm direction; propose scope-faithful finding rewrites under
+    *Substantive proposals* when subheaders are topic-style, vague, or misaligned with Abstract
+    Conclusions and Discussion opening/closing.
+  - Expanded pre-return self-check to 6 questions (adding *Headings & skim path*) and added a
+    matching red-flag row.
+- **Synthetic example & eval spec:** added Example #13 in `examples/before-after.md` and eval case
+  C15 in `tests/cases.md`.
+
 ## 0.4.0 (2026-12-13)
 
 ### Added
